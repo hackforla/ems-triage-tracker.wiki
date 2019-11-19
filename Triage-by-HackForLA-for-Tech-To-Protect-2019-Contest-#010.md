@@ -31,4 +31,22 @@ For the contest submission, the HackForLA team:
 * UI Design - Life Saving Measures screen: Selena Jiang
 * UI Design - Individual Assessment screen: Kelvin Nguyen
 
+### Nov 15 Submission
+The final submissions are located in the "4 - Submissions" folder of the Google Drive folder below.
+
+# Resources
+
+All relevant resources for the initial phase are located here:
+Please contact an admin to get added to the folder. 
+* [Project Google Drive](https://drive.google.com/drive/u/0/folders/1lhaif6UrGv1BvVJCfCQkvrkbJs5cerNm)
+* [EMS Roster](https://docs.google.com/spreadsheets/d/1QBoGKgapgwd51AjR9P9Sk7Z75RErOSgiP_NkNUv8n6M/edit?usp=sharing)
+* [Submission Video](https://drive.google.com/file/d/1WWxADa3aBKtTk47Fx1vzoMSn0-yWKp3X/view?usp=sharing)
+* [HackForLA Slack Channel thread #ems-triage-track](https://app.slack.com/client/T04502KQX/CQ5J1DA72)
+* [App Prototype](https://www..com/file/zKSd9S5UYszO4R6yhsr9NN/EMS-Triage-App-Hi-Fi?node-id=3%3A2927)
+* [Tablet Prototype](https://www..com/proto/zKSd9S5UYszO4R6yhsr9NN/EMS-Triage-App-Hi-Fi?node-id=524%3A7254&scaling=scale-down)
+* Technical Document
+* Record of Submission
+
+
+
 
