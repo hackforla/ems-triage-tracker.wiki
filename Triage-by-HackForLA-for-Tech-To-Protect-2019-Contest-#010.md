@@ -20,3 +20,15 @@ For the contest submission, the HackForLA team:
 8. Created a Technical document
 9. Produced a 3-minute video presentation
 
+### Team Contributors
+* Product Owner: Bonnie Wolfe
+* System Design, Project Advisor: Dr. Stephen M. Hubbard
+* Project Manager, Presentation Build, and UX Research: Shawn Duenas
+* Lead UX/UI Design and UX Research: Simone Wojtaszek
+* Lead UX/UI Design and UX Research: Nicole Doan
+* Logo Design, UX Strategy/Research: Conor McKiernan
+* UX Research:  Richa Srivastava
+* UI Design - Life Saving Measures screen: Selena Jiang
+* UI Design - Individual Assessment screen: Kelvin Nguyen
+
+
