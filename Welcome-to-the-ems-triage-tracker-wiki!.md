@@ -1,5 +1,3 @@
-# Welcome to the ems-triage-tracker wiki!
-
 # History
 This project was started as a submission to the [Tech to Protect Challenge](https://www.techtoprotectchallenge.org/) during November 2019. 
 
