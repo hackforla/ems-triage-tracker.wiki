@@ -39,14 +39,18 @@ The final submissions are located in the "4 - Submissions" folder of the Google 
 All relevant resources for the initial phase are located here:
 Please contact an admin to get added to the folder. 
 * [Project Google Drive](https://drive.google.com/drive/u/0/folders/1lhaif6UrGv1BvVJCfCQkvrkbJs5cerNm)
-* [EMS Roster](https://docs.google.com/spreadsheets/d/1QBoGKgapgwd51AjR9P9Sk7Z75RErOSgiP_NkNUv8n6M/edit?usp=sharing)
+* [Team Roster](https://docs.google.com/spreadsheets/d/1QBoGKgapgwd51AjR9P9Sk7Z75RErOSgiP_NkNUv8n6M/edit?usp=sharing)
 * [Submission Video](https://drive.google.com/file/d/1WWxADa3aBKtTk47Fx1vzoMSn0-yWKp3X/view?usp=sharing)
 * [HackForLA Slack Channel thread #ems-triage-track](https://app.slack.com/client/T04502KQX/CQ5J1DA72)
-* [App Prototype](https://www..com/file/zKSd9S5UYszO4R6yhsr9NN/EMS-Triage-App-Hi-Fi?node-id=3%3A2927)
+* [App Prototype for Edit](https://www..com/file/zKSd9S5UYszO4R6yhsr9NN/EMS-Triage-App-Hi-Fi?node-id=3%3A2927)
+* [App Prototype](https://www.figma.com/proto/zKSd9S5UYszO4R6yhsr9NN/EMS-Triage-App---Hi-Fi?node-id=3%3A2927&scaling=scale-down)
 * [Tablet Prototype](https://www..com/proto/zKSd9S5UYszO4R6yhsr9NN/EMS-Triage-App-Hi-Fi?node-id=524%3A7254&scaling=scale-down)
 * Technical Document
 * Record of Submission
 
+# Next Steps
+By January 2020: from website: "_Top Participants Selected for National Event Contest_: Top-ranked participants from the in-person and the Online Contest invited to the National Award Event."
 
+By April 2020 the winner of this contest will be announced. 
 
 
